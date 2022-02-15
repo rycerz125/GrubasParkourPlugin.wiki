@@ -69,7 +69,9 @@ Teraz robimy superkombinację, otwieramy zakładkę maven z prawej strony okna i
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154129503-7150cc8d-61fe-419b-9bfa-8d5b93c95df2.png)
 
+Po udanej kompilacji plik parkourplugin-*.jar powinien pojawić się w folderze target
 
+![obraz](https://user-images.githubusercontent.com/70965841/154130209-1edbb7b1-bf30-4e5f-80b5-b6c7433cb50c.png)
 
 
 

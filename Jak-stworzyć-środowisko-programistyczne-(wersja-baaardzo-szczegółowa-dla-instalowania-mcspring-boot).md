@@ -22,8 +22,11 @@ Kliknij przycisk Trust project
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154132757-f13f9788-bda7-4b13-a0d9-5f8f895e1ed1.png)
 
-
 Po chwili powinien się stworzyć i otworzyć nowy projekt, teraz trzeba zainstalować go w lokalnym repozytorium maven'a
+
+Zamknij tipy/podpowiedzi
+
+![obraz](https://user-images.githubusercontent.com/70965841/154132985-e1c75dcc-5be5-467e-bd28-7c3315d19786.png)
 
 Najpierw jednak upewnijmy się, że odpowiednia wersja Javy jest zainstalowana i używana w projekcie
 

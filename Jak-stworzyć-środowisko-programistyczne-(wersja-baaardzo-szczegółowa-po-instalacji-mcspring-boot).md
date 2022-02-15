@@ -63,10 +63,13 @@ Potem wybieramy z lewego drzewka opcję Modules i wybieramy wcześniej pobraną 
 ![obraz](https://user-images.githubusercontent.com/70965841/154122782-3ab6b10a-0510-44dc-be6e-5d16e1d7b37d.png)
 
 
-PO INSTALACJI JAVY PROJEKT POWINIEN SIĘ KOMPILOWAĆ. Dodatkowo upewnijmy się, że wszystkie zależności są poprawnie zainstalowane.
+PO INSTALACJI JAVY PROJEKT POWINIEN SIĘ KOMPILOWAĆ.
+
+Teraz robimy superkombinację, otwieramy zakładkę maven z prawej strony okna intellij, klikamy reload all projects, potem klikamy niebieskie kółko z piorunem tak, aby było zaznaczone, na sam koniec klikamy dwuklikiem lifecycle -> package.
+
+![obraz](https://user-images.githubusercontent.com/70965841/154129503-7150cc8d-61fe-419b-9bfa-8d5b93c95df2.png)
 
 
-![obraz](https://user-images.githubusercontent.com/70965841/154128766-d23dd8ef-5f4d-4d5f-8556-850b65c008e5.png)
 
 
 

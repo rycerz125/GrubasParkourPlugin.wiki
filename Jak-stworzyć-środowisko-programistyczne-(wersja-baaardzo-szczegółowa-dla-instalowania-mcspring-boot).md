@@ -10,6 +10,11 @@ Wybieramy opcję Get from VCS
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154131909-a5274315-2a30-43a9-a46f-8665a5b2c7ac.png)
 
+Zainstaluj git, klikając na Download and install
+
+![obraz](https://user-images.githubusercontent.com/70965841/154132179-4e6cfb60-2f03-4af3-8c7b-cfd2b80a2096.png)
+
+
 Wklej w adres URL : https://github.com/AyBiCi/mcspring-boot.git i kliknij Clone
 ![obraz](https://user-images.githubusercontent.com/70965841/154119993-d7c399f3-39d6-4d49-8a91-1f47ddf77874.png)
 

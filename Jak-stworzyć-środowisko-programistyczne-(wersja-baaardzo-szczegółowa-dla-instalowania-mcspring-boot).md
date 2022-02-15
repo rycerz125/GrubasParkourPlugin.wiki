@@ -60,7 +60,7 @@ W tym celu klikamy File->Settings
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154121876-6b14e673-1195-412d-8558-59639731e935.png)
 
-Potem w nowo otworzonym oknie wybieramy z drzewka opcje Build, Execution, Deployment -> Build Tools -> Maven -> Runner, klikając na runner dwuklikiem
+Potem w nowo otworzonym oknie wybieramy z drzewka opcje Build, Execution, Deployment -> Build Tools -> Maven -> Runner (tak jak na screenie pod tą wiadomością), klikając na runner dwuklikiem
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154122084-835f49f9-8e61-4a70-91aa-d7c0d54c8696.png)
 

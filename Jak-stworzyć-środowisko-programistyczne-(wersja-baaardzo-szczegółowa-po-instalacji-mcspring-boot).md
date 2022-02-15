@@ -63,4 +63,11 @@ Potem wybieramy z lewego drzewka opcję Modules i wybieramy wcześniej pobraną 
 ![obraz](https://user-images.githubusercontent.com/70965841/154122782-3ab6b10a-0510-44dc-be6e-5d16e1d7b37d.png)
 
 
+PO INSTALACJI JAVY PROJEKT POWINIEN SIĘ KOMPILOWAĆ. Dodatkowo upewnijmy się, że wszystkie zależności są poprawnie zainstalowane.
+
+
+![obraz](https://user-images.githubusercontent.com/70965841/154128766-d23dd8ef-5f4d-4d5f-8556-850b65c008e5.png)
+
+
+
 

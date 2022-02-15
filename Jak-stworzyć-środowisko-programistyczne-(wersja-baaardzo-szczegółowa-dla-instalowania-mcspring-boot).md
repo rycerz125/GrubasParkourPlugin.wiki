@@ -6,6 +6,10 @@ Kiedy już zainstalujesz ją, musisz jeszcze zainstalować framework mc-springbo
 
 1. Sclonuj projekt mc-springboot z https://github.com/AyBiCi/mcspring-boot.git (można to zrobić używając Intellij)
 
+Wybieramy opcję Get from VCS
+
+![obraz](https://user-images.githubusercontent.com/70965841/154131909-a5274315-2a30-43a9-a46f-8665a5b2c7ac.png)
+
 Wybierz z menu opcję File->New...->Project from Version Control
 
 ![obraz](https://user-images.githubusercontent.com/70965841/154119765-8f078d04-a4b9-447c-ab07-517be159655b.png)

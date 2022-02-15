@@ -1,6 +1,6 @@
 Na samym początku pobierz i zainstaluj najnowszą wersję Intellij (środowisko programistyczne) (testowane na 2021.3.2)
 
-Link do intellij (wybierz wersję community): https://www.jetbrains.com/idea/
+<a href="https://www.jetbrains.com/idea/" target="_blank">Link do intellij</a> (wybierz wersję community)
 
 Kiedy już zainstalujesz ją, musisz jeszcze zainstalować framework mc-springboot:
 

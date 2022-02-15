@@ -18,6 +18,11 @@ Zainstaluj git, klikając na Download and install
 Wklej w adres URL : https://github.com/AyBiCi/mcspring-boot.git i kliknij Clone
 ![obraz](https://user-images.githubusercontent.com/70965841/154119993-d7c399f3-39d6-4d49-8a91-1f47ddf77874.png)
 
+Kliknij przycisk Trust project
+
+![obraz](https://user-images.githubusercontent.com/70965841/154132757-f13f9788-bda7-4b13-a0d9-5f8f895e1ed1.png)
+
+
 Po chwili powinien się stworzyć i otworzyć nowy projekt, teraz trzeba zainstalować go w lokalnym repozytorium maven'a
 
 Najpierw jednak upewnijmy się, że odpowiednia wersja Javy jest zainstalowana i używana w projekcie
